@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nethmi Rathnayake — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ CURSOR GLOW ░░ -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ░░ PARTICLES ░░ -->
+  <canvas id="particles" class="particles-canvas"></canvas>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="#home">NR<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="mailto:nethmirathnayake999@gmail.com" class="btn-hire">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text" data-aos="fade-right">
+        <span class="badge pulse">
+          <span class="badge-dot"></span>
+          Open to opportunities
+        </span>
+        <h1 class="hero-title">
+          Hi, I'm <br />
+          <span class="gradient-text">Nethmi Rathnayake</span>
+        </h1>
+        <p class="hero-role">
+          <span class="role-prefix">I build</span>
+          <span class="typed-wrapper">
+            <span class="typed" id="typed"></span>
+            <span class="cursor-blink">|</span>
+          </span>
+        </p>
+        <p class="hero-desc">
+          Physical Science undergraduate at the University of Sri Jayewardenepura specializing in Computer Science, Mathematics and Physics.
+          Passionate about building secure REST APIs, microservices, and scalable
+          full-stack web applications using Java, Spring Boot, React.js &amp; more.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">
+            View Projects
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/></svg>
+          </a>
+          <a href="#contact" class="btn-outline">Get in Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num" data-target="4">0</span><span class="stat-label">Projects</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="12">0</span><span class="stat-label">Technologies</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="3">0</span><span class="stat-label">Years Study</span></div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap" data-aos="fade-left">
+        <div class="image-ring ring-outer"></div>
+        <div class="image-ring ring-inner"></div>
+        <div class="image-dots"></div>
+        <div class="image-container">
+          <img src="image/image.png" alt="Nethmi Rathnayake" class="profile-img" />
+        </div>
+        <div class="float-badge badge-react">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="20"/>
+          React.js
+        </div>
+        <div class="float-badge badge-spring">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" width="20"/>
+          Spring Boot
+        </div>
+        <div class="float-badge badge-java">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="20"/>
+          Java
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-side" data-aos="fade-right">
+          <div class="about-img-frame">
+            <img src="image/image.png" alt="Nethmi Rathnayake" class="about-img" />
+            <div class="about-img-overlay"></div>
+            <div class="about-img-badge">
+              <span>🎓</span>
+              <span>USJ</span>
+            </div>
+          </div>
+          <div class="about-social">
+            <a href="https://github.com/Nethmi-Rathnayake" target="_blank" class="social-btn" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/nethmi-rathnayake-8287a93a2" target="_blank" class="social-btn" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+            </a>
+            <a href="mailto:nethmirathnayake999@gmail.com" class="social-btn" aria-label="Email">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-text-side" data-aos="fade-left">
+          <h3 class="about-heading">
+            CS Undergraduate &amp; <span class="gradient-text">Full-Stack Developer</span>
+          </h3>
+          <p class="about-para">
+            I'm a Physical Science undergraduate at the <strong>University of Sri Jayewardenepura</strong>
+            specializing in Computer Science, Mathematics and Physics, with hands-on experience in Full Stack Development. I love crafting secure, scalable
+            web applications from database design all the way to polished frontends.
+          </p>
+          <p class="about-para">
+            My expertise spans building RESTful APIs with JWT authentication, microservices
+            architectures with Spring Boot, and modern React/Next.js frontends. I believe in
+            clean OOP design, solid data structures, and software engineering best practices.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label">Name</span>
+              <span class="info-val">Nethmi Rathnayake</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">University</span>
+              <span class="info-val">Uni. of Sri Jayewardenepura</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Degree</span>
+              <span class="info-val">BSc Computer Science</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-val">Rambukkana, Sri Lanka 🇱🇰</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Phone</span>
+              <span class="info-val">+94 78 1301051</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Languages</span>
+              <span class="info-val">Sinhala, English</span>
+            </div>
+          </div>
+          <div class="about-extras">
+            <div class="extra-tag">🏅 School Prefect</div>
+            <div class="extra-tag">📘 KEA English Course</div>
+            <div class="extra-tag">🔐 JWT Auth Specialist</div>
+            <div class="extra-tag">🏗️ Microservices</div>
+          </div>
+          <a href="mailto:nethmirathnayake999@gmail.com" class="btn-primary" style="margin-top:1.5rem;display:inline-flex;">
+            Let's Connect
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Tech <span class="gradient-text">Stack</span></h2>
+        <p class="section-desc">Technologies I work with to bring ideas to life.</p>
+      </div>
+
+      <!-- Skill Categories -->
+      <div class="skill-categories" data-aos="fade-up" data-aos-delay="60">
+
+        <div class="skill-category-card">
+          <h4 class="skill-cat-title">
+            <span class="cat-icon">💻</span> Languages
+          </h4>
+          <div class="skill-pills">
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">PHP</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">C</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <h4 class="skill-cat-title">
+            <span class="cat-icon">🎨</span> Frontend
+          </h4>
+          <div class="skill-pills">
+            <span class="skill-pill">React.js</span>
+            <span class="skill-pill">Next.js</span>
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3</span>
+            <span class="skill-pill">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <h4 class="skill-cat-title">
+            <span class="cat-icon">⚙️</span> Backend
+          </h4>
+          <div class="skill-pills">
+            <span class="skill-pill">Spring Boot</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Express.js</span>
+            <span class="skill-pill">PHP</span>
+            <span class="skill-pill">REST APIs</span>
+            <span class="skill-pill">JWT Auth</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <h4 class="skill-cat-title">
+            <span class="cat-icon">🗄️</span> Databases
+          </h4>
+          <div class="skill-pills">
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">MariaDB</span>
+            <span class="skill-pill">PHP PDO</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <h4 class="skill-cat-title">
+            <span class="cat-icon">🛠️</span> DevOps & Tools
+          </h4>
+          <div class="skill-pills">
+            <span class="skill-pill">Docker</span>
+            <span class="skill-pill">Jenkins</span>
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">GitHub</span>
+            <span class="skill-pill">Postman</span>
+            <span class="skill-pill">Apache</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card">
+          <h4 class="skill-cat-title">
+            <span class="cat-icon">🧠</span> Core Concepts
+          </h4>
+          <div class="skill-pills">
+            <span class="skill-pill">OOP</span>
+            <span class="skill-pill">Data Structures</span>
+            <span class="skill-pill">Microservices</span>
+            <span class="skill-pill">JavaMail/SMTP</span>
+            <span class="skill-pill">CI/CD</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Main tech icons -->
+      <div class="skills-icons-row" data-aos="fade-up" data-aos-delay="150">
+        <div class="skill-icon-item">
+          <div class="skill-icon-wrap" style="--c:#f89820">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"/>
+          </div>
+          <span>Java</span>
+        </div>
+        <div class="skill-icon-item">
+          <div class="skill-icon-wrap" style="--c:#6db33f">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot"/>
+          </div>
+          <span>Spring Boot</span>
+        </div>
+        <div class="skill-icon-item">
+          <div class="skill-icon-wrap" style="--c:#61dafb">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>
+          </div>
+          <span>React.js</span>
+        </div>
+        <div class="skill-icon-item">
+          <div class="skill-icon-wrap" style="--c:#ffffff">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js"/>
+          </div>
+          <span>Next.js</span>
+        </div>
+        <div class="skill-icon-item">
+          <div class="skill-icon-wrap" style="--c:#8892bf">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP"/>
+          </div>
+          <span>PHP</span>
+        </div>
+        <div class="skill-icon-item">
+          <div class="skill-icon-wrap" style="--c:#68a063">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"/>
+          </div>
+          <span>Node.js</span>
+        </div>
+        <div class="skill-icon-item">
+          <div class="skill-icon-wrap" style="--c:#00758f">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"/>
+          </div>
+          <span>MySQL</span>
+        </div>
+        <div class="skill-icon-item">
+          <div class="skill-icon-wrap" style="--c:#2496ed">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"/>
+          </div>
+          <span>Docker</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS ░░ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-desc">Real-world applications built with industry-standard technologies.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 — Job Portal System -->
+        <div class="project-card featured" data-aos="fade-up" data-aos-delay="80">
+          <div class="project-img-wrap">
+            <div class="project-thumb" style="background:#0ea5e9;">
+              <img src="image/Job potral system.jpeg" alt="Job Portal System" style="width:100%;height:100%;object-fit:cover;display:block;" />
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/Nethmi-Rathnayake/job-portal-system" target="_blank" class="overlay-btn outline">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                GitHub
+              </a>
+            </div>
+            <div class="project-featured-badge">⭐ Featured</div>
+          </div>
+          <div class="project-body">
+            <div class="project-number">01</div>
+            <h3 class="project-title">Job Portal System</h3>
+            <p class="project-desc">
+              Professional full-stack job portal inspired by LinkedIn/TopJobs. Enables students to apply for jobs
+              and companies to manage postings with role-based dashboards, JWT auth &amp; resume upload.
+            </p>
+            <ul class="project-features">
+              <li>🔐 JWT login/register with role-based access &amp; password hashing</li>
+              <li>🔍 Browse, search, save &amp; apply for jobs with tracking dashboard</li>
+              <li>🏢 Company &amp; admin dashboards with analytics</li>
+              <li>📄 CV upload system with automated email notifications</li>
+              <li>🏗️ Scalable REST API using PHP PDO &amp; reusable React components</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">React.js</span>
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JWT</span>
+              <span class="tag">Axios</span>
+              <span class="tag">PHP PDO</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nethmi-Rathnayake/job-portal-system" target="_blank" class="link-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 — SkillBridge Lanka -->
+        <div class="project-card featured" data-aos="fade-up" data-aos-delay="160">
+          <div class="project-img-wrap">
+            <div class="project-thumb" style="background:#7c3aed;">
+              <img src="image/SkillBridge Lanka.jpeg" alt="SkillBridge Lanka" style="width:100%;height:100%;object-fit:cover;display:block;" />
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/Nethmi-Rathnayake/skillbridge-lanka" target="_blank" class="overlay-btn outline">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                GitHub
+              </a>
+            </div>
+            <div class="project-featured-badge">⭐ Featured</div>
+          </div>
+          <div class="project-body">
+            <div class="project-number">02</div>
+            <h3 class="project-title">SkillBridge Lanka</h3>
+            <p class="project-desc">
+              Microservices-based student job portal connecting Sri Lankan students and NVQ holders
+              with verified recruiters for part-time and entry-level job opportunities.
+            </p>
+            <ul class="project-features">
+              <li>🔗 RESTful APIs with Spring Boot + React.js frontend</li>
+              <li>🔐 JWT authentication with role-based access control</li>
+              <li>👥 Separate modules: Job Seekers, Recruiters, Admin</li>
+              <li>📋 Job posting, searching &amp; application management</li>
+              <li>🚀 CI/CD pipeline with Jenkins &amp; GitHub auto deployments</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">React.js</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Jenkins</span>
+              <span class="tag">JWT</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nethmi-Rathnayake/skillbridge-lanka" target="_blank" class="link-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 — Lanka Trails -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="240">
+          <div class="project-img-wrap">
+            <div class="project-thumb" style="background:#10b981;">
+              <img src="image/Lanka Trails.jpeg" alt="Lanka Trails" style="width:100%;height:100%;object-fit:cover;display:block;" />
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/Nethmi-Rathnayake/lanka-trails-booking" target="_blank" class="overlay-btn outline">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-number">03</div>
+            <h3 class="project-title">Lanka Trails</h3>
+            <p class="project-desc">
+              Full-stack travel booking platform for Sri Lanka tourism with package browsing,
+              booking, wishlist, user authentication &amp; an admin dashboard.
+            </p>
+            <ul class="project-features">
+              <li>🌴 Package browsing, booking &amp; wishlist features</li>
+              <li>🔐 JWT auth with role-based access control</li>
+              <li>📊 Admin dashboard for packages, bookings &amp; users</li>
+              <li>🔗 RESTful APIs with Express.js &amp; MariaDB</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MariaDB</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">JWT</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nethmi-Rathnayake/lanka-trails-booking" target="_blank" class="link-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 — Restaurant Booking -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="320">
+          <div class="project-img-wrap">
+            <div class="project-thumb" style="background:#f59e0b;">
+              <img src="image/Restaurant Booking System.jpeg" alt="Restaurant Booking System" style="width:100%;height:100%;object-fit:cover;display:block;" />
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/Nethmi-Rathnayake/Restaurant-Table-Booking-Syste" target="_blank" class="overlay-btn outline">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-number">04</div>
+            <h3 class="project-title">Restaurant Booking System</h3>
+            <p class="project-desc">
+              Java GUI-based application for restaurant table reservations with email confirmations
+              via SMTP. Data stored in MySQL using OOP principles.
+            </p>
+            <ul class="project-features">
+              <li>🪑 Table reservations via NetBeans GUI</li>
+              <li>📧 Automated booking confirmations via SMTP</li>
+              <li>🏗️ Built with Java OOP + Swing/JavaFX</li>
+              <li>🗄️ MySQL data persistence</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">OOP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Swing/JavaFX</span>
+              <span class="tag">SMTP</span>
+              <span class="tag">NetBeans</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Nethmi-Rathnayake/Restaurant-Table-Booking-Syste" target="_blank" class="link-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ EDUCATION ░░ -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Education &amp; <span class="gradient-text">Background</span></h2>
+      </div>
+
+      <div class="education-timeline">
+
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="80">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div class="timeline-icon">🎓</div>
+              <div>
+                <span class="timeline-date">2022 – Present</span>
+                <h4 class="timeline-title">BSc in Physical Science (Computer Science)</h4>
+                <p class="timeline-sub">University of Sri Jayewardenepura</p>
+              </div>
+            </div>
+            <p class="timeline-desc">Pursuing a Bachelor of Science degree with a major in Computer Science. Developing expertise in algorithms, software engineering, OOP, and modern full-stack development.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="160">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div class="timeline-icon">📚</div>
+              <div>
+                <span class="timeline-date">2021</span>
+                <h4 class="timeline-title">G.C.E. Advanced Level</h4>
+                <p class="timeline-sub">Combined Maths · Physics · Chemistry</p>
+              </div>
+            </div>
+            <div class="grade-pills">
+              <span class="grade-pill">Combined Mathematics — B</span>
+              <span class="grade-pill">Physics — B</span>
+              <span class="grade-pill">Chemistry — C</span>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="320">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div class="timeline-icon">🏅</div>
+              <div>
+                <span class="timeline-date">Extra-Curricular</span>
+                <h4 class="timeline-title">Leadership &amp; Activities</h4>
+                <p class="timeline-sub">School Prefect · KEA English Course</p>
+              </div>
+            </div>
+            <p class="timeline-desc">Served as a <strong>School Prefect</strong>, demonstrating leadership and responsibility. Completed an English Language Course at KEA, strengthening communication skills.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-desc">Have a project idea or want to collaborate? I'd love to hear from you!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <p class="contact-intro">
+            I'm currently open to <strong>internship</strong> and <strong>entry-level</strong> full-stack
+            developer opportunities. Feel free to reach out!
+          </p>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:nethmirathnayake999@gmail.com">nethmirathnayake999@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/></svg>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+94781301051">+94 78 1301051</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            </div>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/Nethmi-Rathnayake" target="_blank">Nethmi-Rathnayake</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+            </div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/nethmi-rathnayake-8287a93a2" target="_blank">nethmi-rathnayake</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" data-aos="fade-left" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label>Your Email</label>
+              <input type="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="Internship opportunity / Project collaboration" required />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Hi Nethmi, I'd like to discuss..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;justify-content:center;gap:0.6rem;">
+            Send Message
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.037a.5.5 0 0 1 .54.11Z"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">✅ Message sent! Nethmi will get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <div class="footer-logo">NR<span class="dot">.</span></div>
+          <p class="footer-tagline">Full-Stack Developer · USJ · Sri Lanka</p>
+        </div>
+        <div class="footer-nav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://github.com/Nethmi-Rathnayake" target="_blank" aria-label="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/nethmi-rathnayake-8287a93a2" target="_blank" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+          </a>
+          <a href="mailto:nethmirathnayake999@gmail.com" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 <span class="gradient-text">Nethmi Rathnayake</span>. Designed &amp; Built with ❤️ in Sri Lanka.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
